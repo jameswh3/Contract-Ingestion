@@ -1,0 +1,15 @@
+{
+  "display": "Review Item",
+  "display_plural": "Review Items",
+  "primary_attr": "issuetype",
+  "columns": [
+    { "name": "issuetype",   "display": "Issue Type",   "type": "String",  "max_length": 100, "required": true, "primary": true },
+    { "name": "entityname",  "display": "Entity Name",  "type": "String",  "max_length": 100 },
+    { "name": "recordid",    "display": "Record ID",    "type": "String",  "max_length": 36 },
+    { "name": "contractid",  "display": "Contract ID",  "type": "String",  "max_length": 36 },
+    { "name": "issuedetail", "display": "Issue Detail", "type": "Memo",    "max_length": 5000 },
+    { "name": "confidence",  "display": "Confidence",   "type": "Decimal", "precision": 4 },
+    { "name": "status",      "display": "Status",       "type": "String",  "max_length": 50 },
+    { "name": "assignedto",  "display": "Assigned To",  "type": "String",  "max_length": 200 }
+  ]
+}

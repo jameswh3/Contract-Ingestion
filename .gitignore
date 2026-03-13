@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Environment secrets
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# pre-commit cache
+.pre-commit-cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Contract Data
+data/

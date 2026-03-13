@@ -1,0 +1,22 @@
+{
+  "display": "Contract",
+  "display_plural": "Contracts",
+  "primary_attr": "title",
+  "columns": [
+    { "name": "title",              "display": "Title",                "type": "String",  "max_length": 500,  "required": true, "primary": true },
+    { "name": "contractnumber",     "display": "Contract Number",      "type": "String",  "max_length": 100 },
+    { "name": "type",               "display": "Type",                 "type": "String",  "max_length": 100 },
+    { "name": "status",             "display": "Status",               "type": "String",  "max_length": 50 },
+    { "name": "effectivestartdate", "display": "Effective Start Date", "type": "DateTime" },
+    { "name": "effectiveenddate",   "display": "Effective End Date",   "type": "DateTime" },
+    { "name": "executiondate",      "display": "Execution Date",       "type": "DateTime" },
+    { "name": "terminateddate",     "display": "Terminated Date",      "type": "DateTime" },
+    { "name": "issuperseded",       "display": "Is Superseded",        "type": "Boolean" },
+    { "name": "totalcontractvalue", "display": "Total Contract Value", "type": "Decimal", "precision": 2 },
+    { "name": "currencycode",       "display": "Currency Code",        "type": "String",  "max_length": 10 },
+    { "name": "governinglaw",       "display": "Governing Law",        "type": "String",  "max_length": 200 },
+    { "name": "sharepointurl",      "display": "SharePoint URL",       "type": "String",  "max_length": 2000, "url": true },
+    { "name": "contenthash",        "display": "Content Hash",         "type": "String",  "max_length": 64 },
+    { "name": "ingestionstatus",    "display": "Ingestion Status",     "type": "String",  "max_length": 50 }
+  ]
+}

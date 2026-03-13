@@ -1,0 +1,11 @@
+{
+  "display": "Contract Party",
+  "display_plural": "Contract Parties",
+  "primary_attr": "legalname",
+  "columns": [
+    { "name": "legalname",      "display": "Legal Name",      "type": "String", "max_length": 500, "required": true, "primary": true },
+    { "name": "normalizedname", "display": "Normalized Name", "type": "String", "max_length": 500 },
+    { "name": "role",           "display": "Role",            "type": "String", "max_length": 100 },
+    { "name": "isprimary",      "display": "Is Primary",      "type": "Boolean" }
+  ]
+}

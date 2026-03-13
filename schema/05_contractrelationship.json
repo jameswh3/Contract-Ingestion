@@ -1,0 +1,9 @@
+{
+  "display": "Contract Relationship",
+  "display_plural": "Contract Relationships",
+  "primary_attr": "relationshiptype",
+  "columns": [
+    { "name": "relationshiptype", "display": "Relationship Type", "type": "String",  "max_length": 100, "required": true, "primary": true },
+    { "name": "precedencerank",   "display": "Precedence Rank",   "type": "Integer" }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "schema_name":    "{prefix}_contract_{prefix}_contractparty",
+    "referenced":     "contract",
+    "referencing":    "contractparty",
+    "lookup_schema":  "ContractId",
+    "lookup_display": "Contract"
+  },
+  {
+    "schema_name":    "{prefix}_contract_{prefix}_clause",
+    "referenced":     "contract",
+    "referencing":    "clause",
+    "lookup_schema":  "ContractId",
+    "lookup_display": "Contract"
+  },
+  {
+    "schema_name":    "{prefix}_clausetype_{prefix}_clause",
+    "referenced":     "clausetype",
+    "referencing":    "clause",
+    "lookup_schema":  "ClauseTypeId",
+    "lookup_display": "Clause Type"
+  },
+  {
+    "schema_name":    "{prefix}_contract_{prefix}_evidencesnippet",
+    "referenced":     "contract",
+    "referencing":    "evidencesnippet",
+    "lookup_schema":  "ContractId",
+    "lookup_display": "Contract"
+  },
+  {
+    "schema_name":    "{prefix}_clause_{prefix}_evidencesnippet",
+    "referenced":     "clause",
+    "referencing":    "evidencesnippet",
+    "lookup_schema":  "ClauseId",
+    "lookup_display": "Clause"
+  },
+  {
+    "schema_name":    "{prefix}_contract_{prefix}_contractrel_parent",
+    "referenced":     "contract",
+    "referencing":    "contractrelationship",
+    "lookup_schema":  "ParentContractId",
+    "lookup_display": "Parent Contract"
+  },
+  {
+    "schema_name":    "{prefix}_contract_{prefix}_contractrel_child",
+    "referenced":     "contract",
+    "referencing":    "contractrelationship",
+    "lookup_schema":  "ChildContractId",
+    "lookup_display": "Child Contract"
+  }
+]

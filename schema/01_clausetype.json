@@ -1,0 +1,9 @@
+{
+  "display": "Clause Type",
+  "display_plural": "Clause Types",
+  "primary_attr": "name",
+  "columns": [
+    { "name": "name",     "display": "Name",     "type": "String", "max_length": 200, "required": true, "primary": true },
+    { "name": "category", "display": "Category", "type": "String", "max_length": 100 }
+  ]
+}

@@ -1,0 +1,6 @@
+# Contract Management MVP – developer dependencies
+# Install: pip install -r requirements-dev.txt
+
+# Pre-commit framework + notebook output stripping
+pre-commit>=3.7.0
+nbstripout>=0.7.1

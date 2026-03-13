@@ -1,0 +1,27 @@
+{
+  "display": "Clause",
+  "display_plural": "Clauses",
+  "primary_attr": "sectionnumber",
+  "columns": [
+    { "name": "sectionnumber",        "display": "Section Number",         "type": "String",  "max_length": 50,    "required": true, "primary": true },
+    { "name": "clausetext",           "display": "Clause Text",            "type": "Memo",    "max_length": 50000 },
+    { "name": "extractconfidence",    "display": "Extract Confidence",     "type": "Decimal", "precision": 4 },
+    { "name": "clauseeffectivestart", "display": "Clause Effective Start", "type": "DateTime" },
+    { "name": "clauseeffectiveend",   "display": "Clause Effective End",   "type": "DateTime" },
+    { "name": "terminationtype",      "display": "Termination Type",       "type": "String",  "max_length": 100 },
+    { "name": "noticeperioddays",     "display": "Notice Period (Days)",   "type": "Integer" },
+    { "name": "cureperioddays",       "display": "Cure Period (Days)",     "type": "Integer" },
+    { "name": "restrictionstext",     "display": "Restrictions Text",      "type": "Memo",    "max_length": 10000 },
+    { "name": "penaltytype",          "display": "Penalty Type",           "type": "String",  "max_length": 100 },
+    { "name": "penaltyformulatext",   "display": "Penalty Formula Text",   "type": "Memo",    "max_length": 5000 },
+    { "name": "percentofvalue",       "display": "Percent of Value",       "type": "Decimal", "precision": 4 },
+    { "name": "fixedamount",          "display": "Fixed Amount",           "type": "Decimal", "precision": 2 },
+    { "name": "flooramount",          "display": "Floor Amount",           "type": "Decimal", "precision": 2 },
+    { "name": "capamount",            "display": "Cap Amount",             "type": "Decimal", "precision": 2 },
+    { "name": "penaltybasis",         "display": "Penalty Basis",          "type": "String",  "max_length": 200 },
+    { "name": "penaltylogic",         "display": "Penalty Logic",          "type": "Memo",    "max_length": 5000 },
+    { "name": "penaltyconfidence",    "display": "Penalty Confidence",     "type": "Decimal", "precision": 4 },
+    { "name": "quantityvalue",        "display": "Quantity Value",         "type": "Decimal", "precision": 4 },
+    { "name": "unitofmeasure",        "display": "Unit of Measure",        "type": "String",  "max_length": 50 }
+  ]
+}

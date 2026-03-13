@@ -1,0 +1,29 @@
+# Contract Management MVP – Python dependencies
+# Install: pip install -r requirements.txt
+
+# Auth + Graph
+azure-identity>=1.16.0
+msgraph-sdk>=1.5.0
+
+# HTTP / REST
+requests>=2.31.0
+
+# Document text extraction
+# Primary: Azure AI Document Intelligence (Form Recognizer)
+azure-ai-documentintelligence>=1.0.0
+# Fallback: pdfminer for native-text PDFs, python-docx for DOCX
+pdfminer.six>=20221105
+python-docx>=1.1.0
+
+# Data handling
+pandas>=2.2.0
+
+# Configuration – .env file support
+python-dotenv>=1.0.0
+
+# Notebook interop – required for %run between .ipynb files
+nbformat>=5.10.0
+# Hashing / utilities – hashlib is stdlib, no install needed
+
+# LLM clause extraction — Azure OpenAI structured output
+openai>=1.30.0

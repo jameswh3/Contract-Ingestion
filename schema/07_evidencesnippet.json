@@ -1,0 +1,10 @@
+{
+  "display": "Evidence Snippet",
+  "display_plural": "Evidence Snippets",
+  "primary_attr": "extractionmethod",
+  "columns": [
+    { "name": "extractionmethod", "display": "Extraction Method", "type": "String", "max_length": 100, "required": true, "primary": true },
+    { "name": "quotedtext",       "display": "Quoted Text",       "type": "Memo",   "max_length": 10000 },
+    { "name": "pagenumber",       "display": "Page Number",       "type": "Integer" }
+  ]
+}

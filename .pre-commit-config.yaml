@@ -1,0 +1,8 @@
+repos:
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.7.1
+    hooks:
+      - id: nbstripout
+        # Strips all cell outputs from Jupyter notebooks before each commit.
+        # Prevents secrets, large data, and execution results from being
+        # checked in to source control.
